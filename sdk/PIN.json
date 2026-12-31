@@ -1,10 +1,10 @@
 {
     "repository": "https://github.com/sattleme/checkout-php",
-    "commit": "f36b327a37c11585949dbcbcfbec9d29d65eb2e6",
+    "commit": "bf0434fec975323f282e662fa7917669363ba354",
     "version": "1.0.0",
     "files": {
         "LICENSE": "94a471563b03892553bfb2dfdb27090384825ee5a7e33153576cd5dc5df3eb1a",
-        "composer.json": "cf77653ab64c1a05aea2c72ed4b042daa7b68f269b3aaee318259801eb10f698",
+        "composer.json": "3453cd4feeaaba4402f6f2e31e01a7757379b8818c48fdb5a02ac1b76f316b78",
         "spec/PIN.json": "938583d062fae095e746b41e69a562252ed6a5ebd8da5eb9ded8e91fb7b943fe",
         "spec/vectors/fiat.json": "ccdd95c5a1865e88c8c333493ef873e8d28a224573c008047e094c049f57d947",
         "spec/vectors/integration-keys.json": "8d10fddfc7ed3adc272ee02f3369f805e236527c3dfc149d278049377e682bb9",
@@ -34,7 +34,7 @@
         "src/Http/StreamHttpClient.php": "f31e15e598606258daa54a16de8c22401a52113cc483449e3da945fffc9b80cb",
         "src/Internal/Base64.php": "587d5fc13a8e845d1925e84d8de7f12f182d87f9aee383d882e3208f706c4d6a",
         "src/Internal/Bech32.php": "ec67787d13dc0695cc37ee2a5c694c8e9fcbed89a999a73179cbfa44477e9c18",
-        "src/Internal/BigInt.php": "f079542bff69e4133d44209817d13421a074a3d69b2523531c3c1115d9bf8787",
+        "src/Internal/BigInt.php": "304659ebed6574e2439147ac3f92c6484d439c6998fa733912ba5fd70864f484",
         "src/Internal/Channel.php": "c27edd30c16085a516fc2c5abb5ed9cfd4b8eab7f595b596669bf63fb5e7f5a9",
         "src/Internal/Checkout/CheckoutLink.php": "bd63acede83411997e9f033f2ec5638af01411edc7605420320bf37482fbddce",
         "src/Internal/Context.php": "90dc48f6413cf77c4459a87757f1f69059ee297bd34719503bdcb47e6c9db8d7",
