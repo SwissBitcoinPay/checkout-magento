@@ -1,8 +1,8 @@
 <?php
 /**
  * The pinned copy of the PHP SDK (sattleme/checkout) in sdk/: the files its package is made of at
- * one commit of https://github.com/sattleme/checkout-php, unchanged, and sdk/PIN.json saying which
- * commit, which version, and the SHA-256 of each file.
+ * one commit of https://github.com/SwissBitcoinPay/checkout-php, unchanged, and sdk/PIN.json saying
+ * which commit, which version, and the SHA-256 of each file.
  *
  * The package embeds it, prefixed (tools/embed.php): tools/embed/composer.lock takes it from sdk/
  * (a Composer path repository), at the version PIN.json names, which tools/embed/composer.json
@@ -30,7 +30,7 @@ namespace Sattleme\Payment\Tools;
  */
 class SdkPin
 {
-    public const REPOSITORY = 'https://github.com/sattleme/checkout-php';
+    public const REPOSITORY = 'https://github.com/SwissBitcoinPay/checkout-php';
 
     public const PIN = 'PIN.json';
 

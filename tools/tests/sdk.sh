@@ -1,11 +1,11 @@
 #!/bin/sh
 # shellcheck disable=SC2016 # The PHP of `php -r '…'`: its variables are PHP's, not the shell's.
-# The SDK's own test suite (sattleme/checkout-php: tests/, its conformance vectors in spec/), run
-# against the SDK the package ships: the copy in the module's archive (build/dist, tools/build.php),
-# prefixed with Sattleme\Payment\Vendor and patched as tools/embed.php says, with the module's
-# Embedded\Silence it calls. As the SDK runs its suite against a copy prefixed for a plugin
-# (checkout-php's tools/prefix/build.sh): the tests' namespace prefixed as the code's, PHPUnit
-# from the SDK's own development dependencies (its composer.lock), its phpunit.xml.dist.
+# The SDK's own test suite (SwissBitcoinPay/checkout-php: tests/, its conformance vectors in spec/),
+# run against the SDK the package ships: the copy in the module's archive (build/dist,
+# tools/build.php), prefixed with Sattleme\Payment\Vendor and patched as tools/embed.php says, with
+# the module's Embedded\Silence it calls. As the SDK runs its suite against a copy prefixed for a
+# plugin (checkout-php's tools/prefix/build.sh): the tests' namespace prefixed as the code's,
+# PHPUnit from the SDK's own development dependencies (its composer.lock), its phpunit.xml.dist.
 #
 #   sh tools/tests/sdk.sh <checkout-php clone>
 #

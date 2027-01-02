@@ -173,7 +173,7 @@ jobs:
           # shellcheck disable=SC2016 # PHP's variables, not the shell's.
           commit="$(php -r 'echo json_decode(file_get_contents("sdk/PIN.json"), true)["commit"];')"
           git init -q "$RUNNER_TEMP/checkout-php"
-          git -C "$RUNNER_TEMP/checkout-php" fetch -q --depth 1 https://github.com/sattleme/checkout-php.git "$commit"
+          git -C "$RUNNER_TEMP/checkout-php" fetch -q --depth 1 https://github.com/SwissBitcoinPay/checkout-php.git "$commit"
           git -C "$RUNNER_TEMP/checkout-php" checkout -q FETCH_HEAD
           composer install --no-interaction --no-progress --working-dir="$RUNNER_TEMP/checkout-php"
           sh tools/tests/sdk.sh "$RUNNER_TEMP/checkout-php"

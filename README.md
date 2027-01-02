@@ -3,7 +3,7 @@
 A payment module for [Magento Open Source](https://github.com/magento/magento2) 2.4: customers pay
 their orders in bitcoin, in Lightning or on-chain, and the bitcoin goes straight to the merchant's
 [sattle.me](https://sattle.me) wallet. It is built on the
-[sattle.me checkout SDK for PHP](https://github.com/sattleme/checkout-php) (`sattleme/checkout`),
+[sattle.me checkout SDK for PHP](https://github.com/SwissBitcoinPay/checkout-php) (`sattleme/checkout`),
 which makes and checks the invoices, and which the package holds: no sattle.me server, no API key
 of a third party, and the integration key can make invoices that pay the merchant, never spend the
 funds.
@@ -30,7 +30,7 @@ funds.
 2. The customer lands on a payment page of the shop, in its theme and language. The module asks
    the SDK for the order's invoice (a Lightning invoice, a deposit address of the merchant's
    wallet, or both, depending on the amount: see
-   [the SDK](https://github.com/sattleme/checkout-php#on-chain-payments)), and the page shows one
+   [the SDK](https://github.com/SwissBitcoinPay/checkout-php#on-chain-payments)), and the page shows one
    QR code of it (BIP-21 with `lightning=`, or `lightning:`), a button that opens the customer's
    wallet with it, the Lightning invoice and the address to copy, the amount (in sats, in bitcoin
    and in the order's currency), and the time left to pay.
@@ -61,7 +61,7 @@ link (no new invoice then).
 - PHP's `bcmath`, `hash`, `iconv`, `intl`, `json`, `openssl` and `pcre` extensions (those the
   module and the libraries it embeds need, which its `composer.json` requires), 64-bit, and
   OpenSSL with the secp256k1 curve (the
-  [SDK's requirements](https://github.com/sattleme/checkout-php#requirements), which the module
+  [SDK's requirements](https://github.com/SwissBitcoinPay/checkout-php#requirements), which the module
   checks: the method is not offered on a server that lacks them).
 - **Magento's cron** running (`bin/magento cron:install`, or the system's crontab running
   `bin/magento cron:run` every minute), as on any production Magento: it checks the payments in
@@ -365,7 +365,7 @@ alone).
   address, its Bitcoin node). It refuses `localhost`, follows no redirects and checks TLS, and
   refuses IP addresses but for the merchant's Bitcoin node, which may be an IPv4 address and, on a
   local network (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 100.64.0.0/10, a name under `.local`),
-  plain HTTP (the [SDK's rule](https://github.com/sattleme/checkout-php#the-merchants-bitcoin-node)).
+  plain HTTP (the [SDK's rule](https://github.com/SwissBitcoinPay/checkout-php#the-merchants-bitcoin-node)).
   A name may still lead to an address of your own network: if your Magento server sits in a network
   with services of its own, restrict what it can reach to public addresses (a node the server then
   cannot reach is read as one that does not answer).
@@ -430,7 +430,7 @@ alone).
   reachable only from a Magento server on that network.
 - **An underpayment accepted late.** An invoice the SDK reports `expired` is final: the order is
   cancelled, or on hold when something came. In one rare case
-  ([SPEC.md §3](https://github.com/sattleme/checkout-spec/blob/main/SPEC.md#3-data-model)), the
+  ([SPEC.md §3](https://github.com/SwissBitcoinPay/checkout-spec/blob/main/SPEC.md#3-data-model)), the
   merchant accepted in the sattle.me app what an underpaid order received, but a relay that holds
   the acceptance fails at the check after the lease's end: that check gives `expired`, where a later
   one would give `unconfirmed`, then `paid`. The module does not check an expired invoice again: the
@@ -583,7 +583,7 @@ libraries, checks them (below) and writes `vendor/`; commit it after any change 
   of the QR library fails the CI until `php tools/embed.php vendor` is run on its branch and
   `vendor/` committed, so that the code the package ships is in its diff.
 - **The pinned SDK.** `sdk/` holds the SDK's own files at a commit of
-  [checkout-php](https://github.com/sattleme/checkout-php), unchanged, with the test vectors of its
+  [checkout-php](https://github.com/SwissBitcoinPay/checkout-php), unchanged, with the test vectors of its
   repository that need no network (prices in a currency, integration keys, BIP-340, NIP-44), and
   `sdk/PIN.json`: the commit, the version, each file's SHA-256. `php tools/sdk.php check` checks
   the copy file by file, and that `tools/embed/composer.json` takes its version; the unit tests run
@@ -645,7 +645,7 @@ on [Packagist](https://packagist.org/packages/sattleme/module-payment) only: Pac
 tag through its GitHub hook, and Composer then installs the tag's git archive (the module and
 `vendor/`, as `.gitattributes` trims it). No GitHub release is made, no secret is stored, and a
 version Packagist published cannot be changed: a fix is a new version.
-[`release.yml`](https://github.com/sattleme/checkout-magento/blob/main/.github/workflows/release.yml)
+[`release.yml`](https://github.com/SwissBitcoinPay/checkout-magento/blob/main/.github/workflows/release.yml)
 runs the CI again on the tag and checks it (`vX.Y.Z`, the version of `composer.json` and
 `CHANGELOG.md`, a commit of `main`) and the package of that version.
 
