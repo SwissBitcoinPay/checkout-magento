@@ -12,7 +12,7 @@
         "payment",
         "sattleme"
     ],
-    "homepage": "https://github.com/sattleme/checkout-magento",
+    "homepage": "https://github.com/SwissBitcoinPay/checkout-magento",
     "authors": [
         {
             "name": "sattle.me",
@@ -20,9 +20,9 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/sattleme/checkout-magento/issues",
-        "source": "https://github.com/sattleme/checkout-magento",
-        "security": "https://github.com/sattleme/checkout-magento/security/policy"
+        "issues": "https://github.com/SwissBitcoinPay/checkout-magento/issues",
+        "source": "https://github.com/SwissBitcoinPay/checkout-magento",
+        "security": "https://github.com/SwissBitcoinPay/checkout-magento/security/policy"
     },
     "require": {
         "php": "~8.2.0||~8.3.0||~8.4.0||~8.5.0",

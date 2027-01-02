@@ -21,9 +21,9 @@ you can, the steps that show it. Do not test against real merchants' funds or ke
   with another order's payment, makes a second payable invoice for an order, shows a payment page
   to someone without its link, leaks the integration key, or lets a customer make the server do
   more than the checks of their own payment.
-- A flaw of the SDK goes to [checkout-php](https://github.com/sattleme/checkout-php) (its
+- A flaw of the SDK goes to [checkout-php](https://github.com/SwissBitcoinPay/checkout-php) (its
   SECURITY.md); a rule of the protocol itself to
-  [checkout-spec](https://github.com/sattleme/checkout-spec/blob/main/SECURITY.md); a flaw of
+  [checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec/blob/main/SECURITY.md); a flaw of
   Magento to Adobe, as
   [Magento's own policy](https://github.com/magento/magento2/blob/2.4-develop/SECURITY.md) says
   (Adobe's [bug bounty program](https://hackerone.com/adobe), or psirt@adobe.com).
