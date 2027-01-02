@@ -37,7 +37,7 @@ class BigInt
             }
         }
         foreach ($chunks as $chunk) {
-            $value = bcadd(bcmul($value, bcpow('16', (string) \strlen($chunk), 0), 0), (string) hexdec($chunk), 0);
+            $value = bcadd(bcmul($value, bcpow('16', (string) \strlen($chunk), 0), 0), (string) (int) hexdec($chunk), 0);
         }
         return $value;
     }

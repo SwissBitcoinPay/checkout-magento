@@ -117,7 +117,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../sdk",
-                "reference": "c142bbfea84e572838895aee09e195b26a9667eb"
+                "reference": "04103b3e9cd2f6030025043b4470d717c74940f3"
             },
             "require": {
                 "ext-bcmath": "*",
@@ -128,10 +128,10 @@
                 "php": "^8.2"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "3.95.30",
-                "phpstan/phpstan": "2.3.5",
-                "phpstan/phpstan-phpunit": "2.1.2",
-                "phpstan/phpstan-strict-rules": "2.1.1",
+                "friendsofphp/php-cs-fixer": "3.95.32",
+                "phpstan/phpstan": "2.3.7",
+                "phpstan/phpstan-phpunit": "2.1.4",
+                "phpstan/phpstan-strict-rules": "2.1.2",
                 "phpunit/phpunit": "11.5.57"
             },
             "type": "library",
@@ -208,5 +208,5 @@
     "platform-overrides": {
         "php": "8.2.0"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
